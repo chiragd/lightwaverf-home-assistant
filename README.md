@@ -1,3 +1,5 @@
+
+
 # Lightwave RF Component (Platform) for Home Assistant
 Here's an integration of LightwaveRF with Home Assistant (HASS).
 
@@ -32,7 +34,7 @@ Remember you don't need to edit the file. Just note that all of your switches ma
 ### Adding the Lightwave Component to Home Assistant
 The lightwave.py file needs to be placed in the installation directory of Home Assistant. For me this is something like
 ```
-/usr/local/share/lib/python3.4/homeassistant/component/lights/
+/usr/local/share/lib/python3.4/homeassistant/components/light/
 ``` 
 There are instructions to follow on the instructions on the home-assistant website. If you need help, let me know.
 
